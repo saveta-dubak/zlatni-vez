@@ -483,6 +483,8 @@ html{scroll-padding-top:110px}
 .ptile.mini .pt-logo{height:92px;padding:12px}
 .ptile.mini .wordmark{font-size:.95rem}
 .ptile.mini .pt-name{display:none}
+/* sponsor tile centered in the first row */
+@media (min-width:690px) and (max-width:924px){.ptile.mid{grid-column:2;grid-row:1}}
 @media (max-width:420px){.pgrid{grid-template-columns:1fr 1fr}.pt-logo .wordmark{font-size:1rem}}
 /* linked partner tiles */
 a.ptile{text-decoration:none;color:inherit}
